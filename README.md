@@ -19,4 +19,4 @@ This repository documents my daily learning and practical exercises in MySQL.
 ## Learning Evidence 
 
 All practical exercises are maintained as SQL files with descriptions and comments. 
-The Git commit history provides evidence of my continuous learning and progress. 
+The Git commit history provides evidence of my continuous learning and progress.
